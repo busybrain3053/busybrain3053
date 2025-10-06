@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I'm Destiny Noruwa
 
-<!--
-**busybrain3053/busybrain3053** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Analyst passionate about transforming messy data into meaningful insights and clear business decisions.
 
-Here are some ideas to get you started:
+## 🔧 Skills & Tools
+- **Excel:** Data cleaning, advanced formulas, dashboards, and KPI tracking  
+- **SQL:** Data extraction, joins, schema design, and query optimisation  
+- **Python:** Pandas, Matplotlib, Seaborn for data exploration and automation  
+- **Power BI:** Interactive dashboards, DAX measures, and storytelling  
+- **Tableau:** Trend analysis and forecasting  
+- **Other:** Git, Jupyter Notebooks, and basic cloud knowledge (AWS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Featured Projects
+- **Digital Divide Project** – An end-to-end analytics project exploring global inequalities in digital access.  
+  Extracted data through APIs covering **Internet Users (%)**, **Broadband Subscriptions (per 100 people)**, and **GDP per Capita (USD)**. Cleaned and merged the datasets in **Python** using Pandas, designed a **SQL schema** to structure and query the data, and developed an interactive **Power BI dashboard** with advanced **DAX measures** to visualise relationships between income levels, internet access, and broadband affordability across regions.  
+  The project highlights how economic capacity correlates with digital connectivity, offering insights for digital inclusion policies.
+- **Interactive Excel Sales Dashboard** – Dynamic sales performance dashboard with slicers, KPIs, and ROI tracking.  
+- **Global AI Salary Dashboard (Tableau)** – Visualising international pay trends and forecasting salary movements using time-series data.  
+- **Data Cleaning (SQL)** – Transforming raw, inconsistent data into structured, analysis-ready tables using window functions and CTEs.  
+- **Global Health Dashboard (Power BI)** – Tracking global health KPIs, mortality rates, and demographic trends across countries.
+
+## 🎓 Currently Learning (Data Bootcamp)
+- Advanced Power BI (DAX and reporting automation)  
+- Python for analytics (Pandas, Matplotlib)  
+- SQL optimisation and query tuning  
+- Advanced Excel analytics  
+- Tableau dashboards and data storytelling
+
+## 💼 Let’s Connect
+- [LinkedIn](https://www.linkedin.com/in/deenoruwa123211)  
+- 📧 destinynoruwa@email.com  
+- 📍 Liverpool, UK
