@@ -11,7 +11,7 @@ I'm a Data Analyst passionate about transforming messy data into meaningful insi
 - **Other:** Git, Jupyter Notebooks, and basic cloud knowledge (AWS)
 
 ## 📈 Featured Projects
-- **Digital Divide Project(PYTHON USING PANDAS,SQL,POWERBI)** – An end-to-end analytics project exploring global inequalities in digital access.  
+- **Digital Divide Project(Python using Pandas,Sql,PowerBI)** – An end-to-end analytics project exploring global inequalities in digital access.  
   Extracted data through APIs covering **Internet Users (%)**, **Broadband Subscriptions (per 100 people)**, and **GDP per Capita (USD)**. Cleaned and merged the datasets in **Python** using Pandas, designed a **SQL schema** to structure and query the data, and developed an interactive **Power BI dashboard** with advanced **DAX measures** to visualise relationships between income levels, internet access, and broadband affordability across regions.  
   The project highlights how economic capacity correlates with digital connectivity, offering insights for digital inclusion policies.
 - **Interactive Excel Sales Dashboard** – Dynamic sales performance dashboard with slicers, KPIs, and ROI tracking.  
