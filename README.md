@@ -8,7 +8,7 @@ I'm a Data Analyst passionate about transforming messy data into meaningful insi
 - **Python:** Pandas, Matplotlib, Seaborn for data exploration and automation  
 - **Power BI:** Interactive dashboards, DAX measures, and storytelling  
 - **Tableau:** Trend analysis and forecasting  
-- **Other:** Git, Jupyter Notebooks, and basic cloud knowledge (AWS)
+- **Other:** Git, Jupyter Notebooks, and  cloud knowledge (AWS Certified & Azure Fundametal)
 
 ## 📈 Featured Projects
 - **Digital Divide Project(Python using Pandas,Sql,PowerBI)** – An end-to-end analytics project exploring global inequalities in digital access.  
